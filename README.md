@@ -1,1 +1,1 @@
-# 01 Laboratorio cloud: Github Pages Manual
+# 01 Laboratorio cloud: Github Pages Automático

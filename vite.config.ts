@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: '/Laboratorio-cloud-Github-Pages-Manual/',
+  base: '/Laboratorio-cloud-Github-Pages-Automatico/',
   envPrefix: 'PUBLIC_',
   plugins: [
     tanstackRouter({
